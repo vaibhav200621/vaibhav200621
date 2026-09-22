@@ -36,9 +36,6 @@
 ### JobTrack
 A job application tracking platform.
 
-### CareerForge AI
-An AI-powered career readiness platform.
-
 ### To-Do App
 A simple task management application.
 
